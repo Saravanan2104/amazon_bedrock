@@ -10,7 +10,7 @@ st.title("Simple Bedrock Knowledge Base Chat")
 
 region = os.getenv("AWS_REGION", "ap-south-1")
 knowledge_base_id = 'JNIYXBRQFX'
-model_arn = "ap.amazon.nova-lite-v1:0"
+model_arn = "apac.amazon.nova-lite-v1:0"
 
 st.write("Ask a question to your Amazon Bedrock Knowledge Base.")
 
